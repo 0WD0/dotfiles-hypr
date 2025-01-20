@@ -1,0 +1,2 @@
+[pyprland]
+plugins = ["shift_monitors","fetch_client_menu","expose"]
